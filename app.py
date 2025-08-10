@@ -8,6 +8,10 @@ from werkzeug.utils import secure_filename
 from typing import Dict, Any
 import threading
 import json
+from dotenv import load_dotenv
+
+# Load environment variables
+load_dotenv()
 
 app = Flask(__name__)
 app.config['UPLOAD_FOLDER'] = 'uploads'
@@ -21,8 +25,10 @@ os.makedirs(app.config['RESULTS_FOLDER'], exist_ok=True)
 # Store processing status
 processing_status = {}
 
-# Your Numverify API key
-API_KEY = "your_key"
+# Get API key from environment variable
+API_KEY = os.getenv('NUMVERIFY_API_KEY')
+if not API_KEY:
+    raise ValueError("NUMVERIFY_API_KEY environment variable is required. Create a .env file with your API key.")
 
 def allowed_file(filename):
     """Check if file has allowed extension."""

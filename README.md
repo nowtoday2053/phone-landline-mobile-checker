@@ -18,7 +18,14 @@ A modern web application that uses the Numverify API to classify phone numbers f
 pip install -r requirements.txt
 ```
 
-### 2. Start the Web Application
+### 2. Set Up Your API Key
+Create a `.env` file in the project directory:
+```bash
+NUMVERIFY_API_KEY=your_actual_api_key_here
+```
+**⚠️ NEVER commit the .env file to git! It's already in .gitignore**
+
+### 3. Start the Web Application
 ```bash
 python app.py
 ```

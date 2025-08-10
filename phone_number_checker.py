@@ -151,7 +151,7 @@ def main():
     """Main function to run the phone number checker."""
     
     # Configuration
-    API_KEY = "3fb3b62cef2b3991cf2be288a49bc252"
+    API_KEY = "YOUR_API_KEY_HERE"  # Replace with your actual API key
     INPUT_FILE = "phone_numbers.xlsx"  # Change this to your input file name
     OUTPUT_FILE = "phone_numbers_checked.xlsx"
     
