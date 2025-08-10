@@ -22,7 +22,7 @@ os.makedirs(app.config['RESULTS_FOLDER'], exist_ok=True)
 processing_status = {}
 
 # Your Numverify API key
-API_KEY = "3fb3b62cef2b3991cf2be288a49bc252"
+API_KEY = "your_key"
 
 def allowed_file(filename):
     """Check if file has allowed extension."""
